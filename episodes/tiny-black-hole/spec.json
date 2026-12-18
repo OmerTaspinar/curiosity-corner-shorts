@@ -1,0 +1,92 @@
+{
+ "slug": "tiny-black-hole",
+ "title": "An atom-sized black hole could kill a star",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "MIT · The Astrophysical Journal, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "An atom-sized black hole could kill a star.",
+   "visual": "tbh",
+   "mode": "hero",
+   "kicker": "AN *ATOM-SIZED*\nBLACK HOLE",
+   "captions": false
+  },
+  {
+   "id": "early",
+   "text": "Physicists think tiny black holes from the early universe may still be drifting through space.",
+   "visual": "tbh",
+   "mode": "drift",
+   "fx": [
+    [
+     "wind",
+     0.2,
+     4,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "mass",
+   "text": "Each one could weigh as much as an asteroid.",
+   "visual": "tbh",
+   "mode": "mass",
+   "kicker": "ASTEROID\n*MASS*",
+   "kickerWord": 8
+  },
+  {
+   "id": "sink",
+   "text": "If a star captures one, it sinks to the core and starts eating, from the inside.",
+   "visual": "tbh",
+   "mode": "sink",
+   "kicker": "FROM THE\n*INSIDE*",
+   "slam": true,
+   "kickerWord": 15
+  },
+  {
+   "id": "feed",
+   "text": "Slowly, over millions of years, it feeds on the star.",
+   "visual": "tbh",
+   "mode": "feed",
+   "fx": [
+    [
+     "rumble",
+     0.3,
+     3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "jets",
+   "text": "And if the star spins fast enough, jets can blow it apart in under a minute.",
+   "visual": "tbh",
+   "mode": "jets",
+   "kicker": "*BOOM*",
+   "fx": [
+    [
+     "explode",
+     2.4,
+     1.8,
+     0.9
+    ]
+   ],
+   "rise": true,
+   "kickerWord": 11
+  },
+  {
+   "id": "loop",
+   "text": "Some strange explosions we see might be exactly this. A weapon too small to see.",
+   "visual": "tbh",
+   "mode": "outro",
+   "kicker": "TOO SMALL\nTO *SEE*",
+   "kickerWord": 4
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "gravity-message",
+ "title": "A message sent with gravity",
+ "theme": "steel",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "University of Queensland · Science Advances, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Scientists sent a message using gravity.",
+   "visual": "grav",
+   "mode": "hero",
+   "kicker": "A MESSAGE MADE\nOF *GRAVITY*",
+   "captions": false
+  },
+  {
+   "id": "no",
+   "text": "No radio. No light. No wires.",
+   "visual": "grav",
+   "mode": "no",
+   "fx": [
+    [
+     "click",
+     0.2
+    ],
+    [
+     "click",
+     0.8
+    ],
+    [
+     "click",
+     1.4
+    ]
+   ]
+  },
+  {
+   "id": "lift",
+   "text": "In Australia, researchers used an old elevator's 1.8-ton counterweight.",
+   "visual": "grav",
+   "mode": "lift",
+   "kicker": "*1.8 TON*\nWEIGHT",
+   "fx": [
+    [
+     "creak",
+     0.6,
+     2.4,
+     0.5
+    ]
+   ],
+   "kickerWord": 7
+  },
+  {
+   "id": "bits",
+   "text": "Up means one. Down means zero.",
+   "visual": "grav",
+   "mode": "bits",
+   "kicker": "UP = *1*\nDOWN = *0*",
+   "kickerWord": 0
+  },
+  {
+   "id": "wall",
+   "text": "Behind a brick wall, in a bathroom, a gravity sensor felt the tiny pull change.",
+   "visual": "grav",
+   "mode": "wall",
+   "kicker": "THROUGH\nA *WALL*",
+   "slam": true,
+   "kickerWord": 3
+  },
+  {
+   "id": "word",
+   "text": "And it decoded the word: gravity.",
+   "visual": "grav",
+   "mode": "decode",
+   "fx": [
+    [
+     "beep",
+     0.5,
+     0.2,
+     0.4
+    ],
+    [
+     "beep",
+     0.75,
+     0.2,
+     0.4
+    ],
+    [
+     "beep",
+     1.0,
+     0.2,
+     0.4
+    ]
+   ],
+   "sparkle": true
+  },
+  {
+   "id": "slow",
+   "text": "It's slow, one bit per minute. But gravity can't be blocked by walls, rock, or water.",
+   "visual": "grav",
+   "mode": "slow",
+   "kicker": "*CAN'T* BE\nBLOCKED",
+   "kickerWord": 8
+  },
+  {
+   "id": "loop",
+   "text": "Future quantum sensors could send messages straight through solid ground.",
+   "visual": "grav",
+   "mode": "outro",
+   "kicker": "THROUGH\n*SOLID ROCK*",
+   "kickerWord": 8
+  }
+ ]
+}

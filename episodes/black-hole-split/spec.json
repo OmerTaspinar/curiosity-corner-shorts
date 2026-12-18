@@ -1,0 +1,88 @@
+{
+ "slug": "black-hole-split",
+ "title": "Can a black hole split in two?",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Physical Review D, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Can a black hole break in two?",
+   "visual": "bhs",
+   "mode": "hero",
+   "kicker": "A BLACK HOLE\n*SPLITTING?*",
+   "captions": false
+  },
+  {
+   "id": "no",
+   "text": "For decades, the answer was a firm no.",
+   "visual": "bhs",
+   "mode": "no",
+   "kicker": "*NO.*",
+   "kickerWord": 7
+  },
+  {
+   "id": "entropy",
+   "text": "Splitting would lower a black hole's entropy, and physics hates that.",
+   "visual": "bhs",
+   "mode": "entropy"
+  },
+  {
+   "id": "loophole",
+   "text": "But a new study found a loophole.",
+   "visual": "bhs",
+   "mode": "loop1",
+   "kicker": "A *LOOPHOLE*",
+   "slam": true,
+   "kickerWord": 6
+  },
+  {
+   "id": "spin",
+   "text": "If a black hole spins near its maximum speed, the rules leave a tiny opening.",
+   "visual": "bhs",
+   "mode": "spin",
+   "fx": [
+    [
+     "wind",
+     0.2,
+     3.5,
+     0.4
+    ]
+   ],
+   "rise": true
+  },
+  {
+   "id": "pants",
+   "text": "Physicists call it a pair of pants. One black hole goes in, two come out.",
+   "visual": "bhs",
+   "mode": "split",
+   "kicker": "1 IN,\n*2 OUT*",
+   "fx": [
+    [
+     "hit",
+     2.6,
+     1,
+     0.6
+    ]
+   ],
+   "kickerWord": 12
+  },
+  {
+   "id": "search",
+   "text": "Nobody has seen it happen yet, but gamma-ray telescopes could catch the pieces.",
+   "visual": "bhs",
+   "mode": "search"
+  },
+  {
+   "id": "loop",
+   "text": "The most unbreakable thing in the universe might not be.",
+   "visual": "bhs",
+   "mode": "outro"
+  }
+ ]
+}

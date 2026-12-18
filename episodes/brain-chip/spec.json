@@ -1,0 +1,103 @@
+{
+ "slug": "brain-chip",
+ "title": "This computer is alive",
+ "theme": "default",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Princeton University · Nature Electronics, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This computer is alive.",
+   "visual": "neuro",
+   "mode": "hero",
+   "kicker": "THIS COMPUTER\nIS *ALIVE*",
+   "captions": false
+  },
+  {
+   "id": "mesh",
+   "text": "At Princeton, scientists built a tiny 3D mesh of wires and electrodes.",
+   "visual": "neuro",
+   "mode": "mesh",
+   "fx": [
+    [
+     "hum",
+     0.2,
+     3,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "grow",
+   "text": "Then they let tens of thousands of living brain cells grow into it.",
+   "visual": "neuro",
+   "mode": "grow",
+   "kicker": "LIVING\n*BRAIN CELLS*",
+   "slam": true,
+   "kickerWord": 8
+  },
+  {
+   "id": "wire",
+   "text": "The cells wired themselves into a network.",
+   "visual": "neuro",
+   "mode": "wire",
+   "fx": [
+    [
+     "zap",
+     0.5,
+     0.9,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "learn",
+   "text": "And it learned to tell electrical patterns apart, by where they hit, and by their timing.",
+   "visual": "neuro",
+   "mode": "learn",
+   "kicker": "IT *LEARNED*",
+   "kickerWord": 2
+  },
+  {
+   "id": "months",
+   "text": "The team watched it for more than six months.",
+   "visual": "neuro",
+   "mode": "months"
+  },
+  {
+   "id": "power",
+   "text": "Why bother? A brain uses about a millionth of the power of today's AI for similar tasks.",
+   "visual": "compare",
+   "compare": {
+    "items": [
+     {
+      "label": "AI",
+      "value": 1000000,
+      "text": "1,000,000×",
+      "color": "#ff6f6f"
+     },
+     {
+      "label": "BRAIN",
+      "value": 24000,
+      "text": "1×",
+      "color": "#7dffb0"
+     }
+    ],
+    "stagger": 0.6
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the computers of the future might be grown, not built.",
+   "visual": "neuro",
+   "mode": "outro",
+   "kicker": "GROWN,\n*NOT BUILT*",
+   "kickerWord": 8
+  }
+ ]
+}

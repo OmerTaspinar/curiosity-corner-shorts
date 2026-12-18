@@ -1,0 +1,99 @@
+{
+ "slug": "mars-hot-south",
+ "title": "Mars has a hot secret",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · AUG 2026",
+ "source": "Caltech · Nature, Aug 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Mars has a hot secret.",
+   "visual": "mars",
+   "mode": "hero",
+   "kicker": "MARS IS\n*HOT INSIDE*",
+   "captions": false
+  },
+  {
+   "id": "dead",
+   "text": "Mars looks dead. Cold, dusty, frozen.",
+   "visual": "mars",
+   "mode": "dead",
+   "fx": [
+    [
+     "wind",
+     0,
+     3,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "track",
+   "text": "But scientists tracked tiny changes in the speed of three orbiting spacecraft, over decades.",
+   "visual": "mars",
+   "mode": "probes",
+   "fx": [
+    [
+     "beep",
+     1.0,
+     0.2,
+     0.3
+    ],
+    [
+     "beep",
+     2.2,
+     0.2,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "flex",
+   "text": "As the Sun's gravity squeezes Mars, the planet flexes, and that nudges the spacecraft.",
+   "visual": "mars",
+   "mode": "flex"
+  },
+  {
+   "id": "hot",
+   "text": "The result: its southern interior is 200 to 400 degrees Celsius hotter than the north.",
+   "visual": "mars",
+   "mode": "heat",
+   "kicker": "*+400°C*\nIN THE SOUTH",
+   "slam": true,
+   "kickerWord": 6
+  },
+  {
+   "id": "molten",
+   "text": "It may even be partly molten.",
+   "visual": "mars",
+   "mode": "molten",
+   "fx": [
+    [
+     "rumble",
+     0.2,
+     2,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "split",
+   "text": "Mars already looks split in two: low northern plains, high southern highlands.",
+   "visual": "mars",
+   "mode": "split"
+  },
+  {
+   "id": "loop",
+   "text": "That buried heat might be why the planet looks like two different worlds.",
+   "visual": "mars",
+   "mode": "outro",
+   "kicker": "TWO\n*WORLDS*",
+   "kickerWord": 12
+  }
+ ]
+}

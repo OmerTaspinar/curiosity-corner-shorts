@@ -1,0 +1,76 @@
+{
+ "slug": "saturn-decagon",
+ "title": "Saturn's 10-sided storm",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · SEP 2026",
+ "source": "Science Advances, Sep 2026 · Hubble OPAL",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Saturn has a ten-sided storm.",
+   "visual": "decagon",
+   "mode": "hero",
+   "kicker": "A *10-SIDED*\nSTORM",
+   "captions": false
+  },
+  {
+   "id": "hex",
+   "text": "Its north pole has a famous hexagon, known for more than forty years.",
+   "visual": "decagon",
+   "mode": "hex",
+   "kicker": "THE *HEXAGON*",
+   "kickerWord": 6
+  },
+  {
+   "id": "hubble",
+   "text": "Now, Hubble images from 2023 onward reveal something new at the south pole.",
+   "visual": "decagon",
+   "mode": "flip",
+   "rise": true
+  },
+  {
+   "id": "ten",
+   "text": "A decagon. Ten straight sides, made of clouds.",
+   "visual": "decagon",
+   "mode": "dec",
+   "kicker": "*TEN* SIDES",
+   "slam": true,
+   "kickerWord": 1
+  },
+  {
+   "id": "cassini",
+   "text": "The strange part? Cassini orbited Saturn for thirteen years and saw no sign of it.",
+   "visual": "decagon",
+   "mode": "cassini",
+   "kicker": "*NO SIGN*",
+   "kickerWord": 12
+  },
+  {
+   "id": "hiding",
+   "text": "So either it formed recently, or it was hiding.",
+   "visual": "decagon",
+   "mode": "hide",
+   "fx": [
+    [
+     "hum",
+     0.2,
+     2.5,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And no one knows what draws these perfect shapes. Nature isn't supposed to use a ruler.",
+   "visual": "decagon",
+   "mode": "outro",
+   "kicker": "NATURE'S\n*RULER?*",
+   "kickerWord": 15
+  }
+ ]
+}

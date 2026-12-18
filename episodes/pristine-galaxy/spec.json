@@ -1,0 +1,73 @@
+{
+ "slug": "pristine-galaxy",
+ "title": "A galaxy almost pure Big Bang",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Gemini South · Nature, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This galaxy is almost pure Big Bang.",
+   "visual": "pristine",
+   "mode": "hero",
+   "kicker": "ALMOST PURE\n*BIG BANG*",
+   "captions": false
+  },
+  {
+   "id": "forged",
+   "text": "Almost every atom heavier than helium was forged inside stars.",
+   "visual": "pristine",
+   "mode": "forge"
+  },
+  {
+   "id": "first",
+   "text": "So the first galaxies should be nearly pure hydrogen and helium.",
+   "visual": "pristine",
+   "mode": "hhe"
+  },
+  {
+   "id": "found",
+   "text": "Now a telescope in Chile has found one, by accident.",
+   "visual": "pristine",
+   "mode": "found",
+   "kicker": "BY\n*ACCIDENT*",
+   "slam": true,
+   "kickerWord": 9
+  },
+  {
+   "id": "shadow",
+   "text": "It showed up as a shadow, absorbing light from a quasar far behind it.",
+   "visual": "pristine",
+   "mode": "shadow"
+  },
+  {
+   "id": "carbon",
+   "text": "It has about eleven thousand times less carbon than our solar system.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 11000,
+    "suffix": "×",
+    "unit": "LESS CARBON",
+    "color": "#9fc8ff"
+   }
+  },
+  {
+   "id": "stars",
+   "text": "It may have fewer than ten thousand stars. Our galaxy has hundreds of billions.",
+   "visual": "pristine",
+   "mode": "stars"
+  },
+  {
+   "id": "loop",
+   "text": "Looking at it is like seeing the universe before it learned to cook.",
+   "visual": "pristine",
+   "mode": "outro"
+  }
+ ]
+}

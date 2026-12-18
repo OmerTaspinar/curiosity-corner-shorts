@@ -1,0 +1,103 @@
+{
+ "slug": "fire-amoeba",
+ "title": "The fire amoeba",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Syracuse University · Cell, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Life just broke a heat record.",
+   "visual": "amoeba",
+   "mode": "hero",
+   "kicker": "LIFE BROKE A\n*HEAT RECORD*",
+   "captions": false,
+   "fx": [
+    [
+     "sizzle",
+     0.4,
+     2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "limit",
+   "text": "For complex life, scientists thought sixty degrees Celsius was the limit.",
+   "visual": "amoeba",
+   "mode": "limit",
+   "kicker": "*60°C* LIMIT",
+   "kickerWord": 5
+  },
+  {
+   "id": "spring",
+   "text": "Then, in volcanic hot springs in California, they found this.",
+   "visual": "amoeba",
+   "mode": "spring",
+   "fx": [
+    [
+     "rumble",
+     0.2,
+     2.5,
+     0.5
+    ]
+   ],
+   "rise": true
+  },
+  {
+   "id": "name",
+   "text": "Incendiamoeba cascadensis. The fire amoeba.",
+   "visual": "amoeba",
+   "mode": "reveal",
+   "kicker": "THE *FIRE*\nAMOEBA",
+   "slam": true,
+   "pron": {
+    "Incendiamoeba": "ɪnsˌɛndiəmˈibə",
+    "cascadensis": "kˌæskədˈɛnsɪs"
+   },
+   "kickerWord": 3
+  },
+  {
+   "id": "grow",
+   "text": "It grows best around fifty-seven degrees, and it was caught dividing at sixty-three.",
+   "visual": "amoeba",
+   "mode": "divide",
+   "kicker": "DIVIDING AT\n*63°C*",
+   "kickerWord": 12
+  },
+  {
+   "id": "shell",
+   "text": "Heat it to seventy, and it changes shape and builds a protective shell.",
+   "visual": "amoeba",
+   "mode": "shell",
+   "fx": [
+    [
+     "sizzle",
+     0.3,
+     2.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "revive",
+   "text": "Cool it down, and it comes back.",
+   "visual": "amoeba",
+   "mode": "revive",
+   "kicker": "IT COMES\n*BACK*",
+   "sparkle": true,
+   "kickerWord": 6
+  },
+  {
+   "id": "loop",
+   "text": "So if complex life can survive this, where else could it be hiding?",
+   "visual": "amoeba",
+   "mode": "outro"
+  }
+ ]
+}

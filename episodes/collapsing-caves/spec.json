@@ -1,0 +1,106 @@
+{
+ "slug": "collapsing-caves",
+ "title": "Caves collapsing upward",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Communications Earth & Environment, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "These trenches are caves collapsing upward.",
+   "visual": "trench",
+   "mode": "hero",
+   "kicker": "CAVES COLLAPSING\n*UPWARD*",
+   "captions": false,
+   "fx": [
+    [
+     "rumble",
+     0.5,
+     2,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "plain",
+   "text": "Australia's Nullarbor Plain is one of the largest limestone regions on Earth.",
+   "visual": "trench",
+   "mode": "plain",
+   "pron": {
+    "Nullarbor": "nˈʌləbɔɹ"
+   }
+  },
+  {
+   "id": "lines",
+   "text": "Across it run long, straight trenches, up to twenty kilometers long.",
+   "visual": "trench",
+   "mode": "lines",
+   "kicker": "UP TO *20 KM*",
+   "kickerWord": 8
+  },
+  {
+   "id": "river",
+   "text": "But no river made them. There's no sign of flowing water.",
+   "visual": "trench",
+   "mode": "noriver",
+   "kicker": "*NO* RIVER",
+   "kickerWord": 2
+  },
+  {
+   "id": "scan",
+   "text": "So scientists looked underneath, with drones, boreholes, and geophysics.",
+   "visual": "trench",
+   "mode": "scan",
+   "fx": [
+    [
+     "beep",
+     0.8,
+     0.2,
+     0.3
+    ],
+    [
+     "beep",
+     1.6,
+     0.2,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "below",
+   "text": "Under the trenches: zones of broken rock, lined up with caves.",
+   "visual": "trench",
+   "mode": "below",
+   "kicker": "HIDDEN\n*CAVES*",
+   "slam": true,
+   "kickerWord": 10
+  },
+  {
+   "id": "slow",
+   "text": "Buried caves are slowly collapsing upward, over millions of years.",
+   "visual": "trench",
+   "mode": "collapse",
+   "fx": [
+    [
+     "rumble",
+     0.3,
+     3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And similar shapes on Mars could point to caves there, where life might shelter from radiation.",
+   "visual": "trench",
+   "mode": "outro",
+   "kicker": "CAVES ON\n*MARS?*",
+   "kickerWord": 4
+  }
+ ]
+}

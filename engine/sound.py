@@ -231,6 +231,32 @@ def fx_sound(name, d=1.0):
         return reverb(stereo(y), 1.0, 0.2)
     raise ValueError('unknown fx ' + name)
 
+def drone(total, root=55.0):
+    """dark mystery bed: detuned low drone + tritone shimmer + slowly breathing noise"""
+    tt = t_(total); y = np.zeros(len(tt))
+    for m, a in ((0.5, 0.6), (1, 1.0), (1.5, 0.35), (1.414, 0.18), (2, 0.3)):
+        for det in (-0.08, 0.0, 0.09):
+            f = root * m * 2 ** (det / 12); y += signal.sawtooth(2 * np.pi * f * tt + rs.random() * 6) * a
+    lfo = 0.5 + 0.5 * np.sin(2 * np.pi * 0.05 * tt)
+    y = lp(y, 260, 2) * (0.75 + 0.25 * lfo)
+    sh = sum(np.sin(2 * np.pi * f * tt + rs.random() * 6) for f in (1244.5, 1760.0)) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.13 * tt)) * 0.02
+    air = sweep_filter(noise(len(tt)), 600, 2400, q=1.0) * 0.05 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.09 * tt + 1))
+    y = y / np.abs(y).max() * 0.38 + sh + air
+    fade = np.minimum(1, tt / 1.5) * np.minimum(1, (total - tt) / 1.2)
+    return reverb(np.stack([y, np.roll(y, int(0.017 * SR))], 1), 2.5, 0.25) * fade[:, None]
+
+def pulse(total, start, bpm=68):
+    """heartbeat-like sub pulses + soft ticking texture (no drums), for tension"""
+    out = np.zeros((int(total * SR), 2)); spb = 60 / bpm
+    def lub(g=1.0):
+        tt = t_(0.35); f = 38 + 50 * np.exp(-tt * 25); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 11) * g
+    b = 0
+    while start + b * spb < total - 0.8:
+        tb = start + b * spb; place(out, stereo(lub(0.9)), tb); place(out, stereo(lub(0.55)), tb + 0.22)
+        for q in range(4): place(out, stereo(tick(q == 0) * 0.25, 0.35 if q % 2 else -0.35), tb + q * spb / 4)
+        b += 1
+    return out
+
 # ---------------- arrangement ----------------
 def main(ep):
     spec = json.load(open(f"{ROOT}/episodes/{ep}/spec.json"))
@@ -242,9 +268,11 @@ def main(ep):
     v = hp(voice, 90); v = v + 0.25 * bp(v, 2500, 6000); v = np.tanh(v * 1.2) / np.tanh(1.2)
 
     music = np.zeros((N, 2)); sfx = np.zeros((N, 2)); growl_track = np.zeros(N)
-    music += pad(total)
     first_cut = tim["scenes"][1]["t0"]
-    music += beat(total, first_cut, 96) * 0.55
+    mystery = spec.get("music") == "mystery"
+    if mystery: music += drone(total) * 1.15; music += pulse(total, first_cut, spec.get("bpm", 68)) * 0.7
+    else: music += pad(total); music += beat(total, first_cut, 96) * 0.55
+    hush = np.ones(N)
     sc_by_id = {s["id"]: s for s in spec["scenes"]}
     for i, s in enumerate(tim["scenes"]):
         sp = sc_by_id[s["id"]]; t0 = s["t0"]
@@ -255,11 +283,17 @@ def main(ep):
             w = whoosh(0.75, 0.6, pan_from=-0.8 if i % 2 else 0.8, pan_to=0.8 if i % 2 else -0.8)
             place(sfx, w, t0 - 0.45, 0.8)
         if sp.get("sfx") == "impact" and i > 0: place(sfx, impact(1.4, 60, 30), t0 + 0.02, 0.6)
+        if sp.get("rise"): place(sfx, riser(2.0), t0 - 1.9, 0.5)
+        if i > 0 and sp.get("slam") and sp.get("kicker"):   # mid-video cliffhanger: drop the bed, then hit
+            kw = sp.get("kickerWord"); kt = s["words"][kw]["s"] if kw is not None else t0 + 0.12
+            a, b = int(max(0, kt - 0.55) * SR), int((kt + 0.15) * SR); L = b - a
+            hush[a:b] = np.minimum(hush[a:b], 1 - 0.85 * np.sin(np.pi * np.linspace(0, 1, L)) ** 0.5)
+            place(sfx, impact(1.6, 62, 30), kt + 0.15, 0.75); place(sfx, braam(1.8), kt + 0.12, 0.45)
         # headline word pops
         if sp.get("kicker"):
             kw = sp.get("kickerWord"); kt = s["words"][kw]["s"] if kw is not None else t0 + 0.1
             nwords = len(sp["kicker"].replace("\n", " ").split())
-            if i == 0 and sp.get("slam", True):
+            if (i == 0 and sp.get("slam", True)) or (i > 0 and sp.get("slam")):
                 kt = s["words"][kw]["s"] if kw is not None else t0
                 for j in range(nwords): place(sfx, stereo(thud(), (-0.3 if j % 2 else 0.3)), kt + j * 0.13 + 0.15, 0.8)
             else:
@@ -286,9 +320,9 @@ def main(ep):
     venv = np.abs(signal.hilbert(lp(np.abs(v), 30)))
     venv = signal.sosfiltfilt(signal.butter(1, 6, 'low', fs=SR, output='sos'), np.abs(v)) * 6
     duck = 1 - 0.65 * np.clip(venv / (venv.max() * 0.25 + 1e-9), 0, 1)
-    music *= duck[:, None]
+    music *= (duck * hush)[:, None]
     sfx_duck = 1 - 0.45 * np.clip(venv / (venv.max() * 0.25 + 1e-9), 0, 1)
-    bed = music * 0.32 + sfx * 0.55 * sfx_duck[:, None]
+    bed = music * (0.3 if mystery else 0.32) + sfx * 0.55 * sfx_duck[:, None]
     mix = bed + stereo(v * 1.1)
     sf.write(f"{ROOT}/episodes/{ep}/build_bed.wav", bed.astype(np.float32), SR); sf.write(f"{ROOT}/episodes/{ep}/build_vox.wav", (v * 1.1).astype(np.float32), SR)
     mix = np.tanh(mix * 1.1) * 0.95

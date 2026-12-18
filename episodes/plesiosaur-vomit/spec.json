@@ -1,0 +1,93 @@
+{
+ "slug": "plesiosaur-vomit",
+ "title": "Fossilized vomit",
+ "theme": "ocean",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Equinor · Geological Magazine, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Scientists found fossilized vomit from the age of dinosaurs.",
+   "visual": "vomit",
+   "mode": "hero",
+   "kicker": "FOSSIL\n*VOMIT*",
+   "captions": false
+  },
+  {
+   "id": "norway",
+   "text": "Off the coast of Norway, drilling for a carbon storage site brought up strange lumps.",
+   "visual": "vomit",
+   "mode": "drill",
+   "fx": [
+    [
+     "rumble",
+     0.4,
+     3,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "lumps",
+   "text": "More than twenty of them, from walnut to mango size.",
+   "visual": "vomit",
+   "mode": "lumps",
+   "kicker": "*20+* LUMPS",
+   "kickerWord": 2
+  },
+  {
+   "id": "name",
+   "text": "They're regurgitalites. Fossil vomit.",
+   "visual": "vomit",
+   "mode": "name",
+   "kicker": "*REGURGITALITES*",
+   "slam": true,
+   "pron": {
+    "regurgitalites": "ɹɪɡˈɜɹʤɪtəlˌaɪts"
+   },
+   "kickerWord": 1
+  },
+  {
+   "id": "inside",
+   "text": "Inside: shells, sea lilies, and the hard parts of squid-like animals called belemnites.",
+   "visual": "vomit",
+   "mode": "inside",
+   "pron": {
+    "belemnites": "bˈɛləmnˌaɪts"
+   }
+  },
+  {
+   "id": "who",
+   "text": "The likely culprits: long-necked marine reptiles called plesiosaurs.",
+   "visual": "vomit",
+   "mode": "plesio",
+   "kicker": "*PLESIOSAURS*",
+   "kickerWord": 7
+  },
+  {
+   "id": "why",
+   "text": "They ate shellfish from the deep seabed, then swam to shallow water and threw up the hard parts.",
+   "visual": "vomit",
+   "mode": "swim",
+   "fx": [
+    [
+     "splash",
+     2.6,
+     1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "A meal from over 100 million years ago, and we can still read the menu.",
+   "visual": "vomit",
+   "mode": "outro"
+  }
+ ]
+}

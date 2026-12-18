@@ -1,0 +1,80 @@
+{
+ "slug": "sixth-dwarf",
+ "title": "A possible sixth dwarf planet",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Harvard & Smithsonian CfA · Rubin Observatory",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Our solar system may have a new dwarf planet.",
+   "visual": "dwarf",
+   "mode": "hero",
+   "kicker": "A NEW\n*DWARF PLANET?*",
+   "captions": false
+  },
+  {
+   "id": "found",
+   "text": "In October, an astronomer spotted something moving in Rubin Observatory data.",
+   "visual": "dwarf",
+   "mode": "detect",
+   "fx": [
+    [
+     "beep",
+     1.8,
+     0.2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "size",
+   "text": "It's roughly a thousand kilometers wide, and farther out than Pluto.",
+   "visual": "dwarf",
+   "mode": "size",
+   "kicker": "*≈1,000 KM*",
+   "kickerWord": 3
+  },
+  {
+   "id": "why",
+   "text": "So why did nobody see it? It was hiding in front of the Milky Way.",
+   "visual": "dwarf",
+   "mode": "hide",
+   "kicker": "HIDING IN\n*THE MILKY WAY*",
+   "slam": true,
+   "kickerWord": 13
+  },
+  {
+   "id": "stars",
+   "text": "Countless background stars buried its faint movement.",
+   "visual": "dwarf",
+   "mode": "stars"
+  },
+  {
+   "id": "back",
+   "text": "Once they knew where to look, they found it in images going back to 2016.",
+   "visual": "dwarf",
+   "mode": "track",
+   "kicker": "SEEN SINCE\n*2016*",
+   "kickerWord": 14
+  },
+  {
+   "id": "sixth",
+   "text": "If confirmed, it'll be the sixth recognized dwarf planet.",
+   "visual": "dwarf",
+   "mode": "lineup",
+   "sparkle": true
+  },
+  {
+   "id": "loop",
+   "text": "And it's probably not the last one hiding out there.",
+   "visual": "dwarf",
+   "mode": "outro"
+  }
+ ]
+}

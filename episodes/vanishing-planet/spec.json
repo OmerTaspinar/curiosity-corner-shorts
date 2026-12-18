@@ -1,0 +1,116 @@
+{
+ "slug": "vanishing-planet",
+ "title": "A planet just vanished",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "UCLA · Astrophysical Journal Letters, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "A planet just disappeared.",
+   "visual": "sys",
+   "mode": "hero",
+   "kicker": "A PLANET\n*VANISHED*",
+   "captions": false
+  },
+  {
+   "id": "watch",
+   "text": "For seven years, NASA's TESS telescope watched it cross its star, every eight days.",
+   "visual": "sys",
+   "mode": "transit",
+   "fx": [
+    [
+     "beep",
+     2.2,
+     0.2,
+     0.4
+    ],
+    [
+     "beep",
+     3.4,
+     0.2,
+     0.4
+    ],
+    [
+     "beep",
+     4.6,
+     0.2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "gone",
+   "text": "Then, in March 2026, nothing.",
+   "visual": "sys",
+   "mode": "gone",
+   "kicker": "*NOTHING.*",
+   "slam": true,
+   "kickerWord": 4
+  },
+  {
+   "id": "still",
+   "text": "No explosion. No collision. It's still there.",
+   "visual": "sys",
+   "mode": "still",
+   "kicker": "IT'S STILL\n*THERE*",
+   "kickerWord": 5
+  },
+  {
+   "id": "tug",
+   "text": "A hidden second planet is tugging on it, slowly tilting its orbit.",
+   "visual": "sys",
+   "mode": "tug",
+   "fx": [
+    [
+     "hum",
+     0.3,
+     3.5,
+     0.4
+    ]
+   ],
+   "rise": true
+  },
+  {
+   "id": "miss",
+   "text": "Now its path misses the star from our point of view, so we can't see it pass.",
+   "visual": "sys",
+   "mode": "miss"
+  },
+  {
+   "id": "back",
+   "text": "It should drift back into view in thirty to fifty years.",
+   "visual": "timeline",
+   "timeline": {
+    "marks": [
+     {
+      "label": "2019",
+      "sub": "FIRST SEEN"
+     },
+     {
+      "label": "2026",
+      "sub": "GONE"
+     },
+     {
+      "label": "2056+",
+      "sub": "BACK",
+      "accent": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So how many planets are hiding from us right now?",
+   "visual": "sys",
+   "mode": "outro",
+   "kicker": "HOW MANY ARE\n*HIDING?*",
+   "kickerWord": 5
+  }
+ ]
+}

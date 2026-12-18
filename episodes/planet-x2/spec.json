@@ -1,0 +1,73 @@
+{
+ "slug": "planet-x2",
+ "title": "A hidden planet twice Earth's mass",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Monthly Notices of the RAS, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "There may be a planet we've never seen.",
+   "visual": "px2",
+   "mode": "hero",
+   "kicker": "A *HIDDEN*\nPLANET",
+   "captions": false
+  },
+  {
+   "id": "orbits",
+   "text": "Far beyond Neptune, icy worlds move in strange, stretched, tilted orbits.",
+   "visual": "px2",
+   "mode": "orbits"
+  },
+  {
+   "id": "pull",
+   "text": "Something seems to be pulling on them.",
+   "visual": "px2",
+   "mode": "pull",
+   "kicker": "SOMETHING\n*PULLING*",
+   "kickerWord": 4
+  },
+  {
+   "id": "sim",
+   "text": "Astronomers ran 4.5 billion years of solar system history in a computer.",
+   "visual": "px2",
+   "mode": "sim",
+   "fx": [
+    [
+     "riser",
+     0.4,
+     2.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "match",
+   "text": "The best match? A planet about twice the mass of Earth, still out there.",
+   "visual": "px2",
+   "mode": "reveal",
+   "kicker": "*2×* EARTH",
+   "slam": true,
+   "kickerWord": 6
+  },
+  {
+   "id": "dark",
+   "text": "So far away that sunlight barely reaches it, it would be almost invisible to telescopes.",
+   "visual": "px2",
+   "mode": "dark"
+  },
+  {
+   "id": "loop",
+   "text": "No one has seen it yet. But if it's real, our solar system had nine planets all along.",
+   "visual": "px2",
+   "mode": "outro",
+   "kicker": "*9* PLANETS?",
+   "kickerWord": 14
+  }
+ ]
+}

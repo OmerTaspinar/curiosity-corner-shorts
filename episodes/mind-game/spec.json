@@ -1,0 +1,107 @@
+{
+ "slug": "mind-game",
+ "title": "Playing a game with thoughts",
+ "theme": "default",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Yale University · Nature Neuroscience, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "They played a game using only their thoughts.",
+   "visual": "mind",
+   "mode": "hero",
+   "kicker": "PLAYING WITH\n*THOUGHTS*",
+   "captions": false
+  },
+  {
+   "id": "no",
+   "text": "No controller. No implant. Just a brain scanner.",
+   "visual": "mind",
+   "mode": "no"
+  },
+  {
+   "id": "mri",
+   "text": "At Yale, people lay inside an MRI that read their brain every two seconds.",
+   "visual": "mind",
+   "mode": "mri",
+   "fx": [
+    [
+     "hum",
+     0,
+     4,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "move",
+   "text": "Each scan was turned into a direction, steering a character through a virtual arena.",
+   "visual": "mind",
+   "mode": "arena",
+   "fx": [
+    [
+     "beep",
+     1.5,
+     0.2,
+     0.3
+    ],
+    [
+     "beep",
+     2.5,
+     0.2,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "old",
+   "text": "Older systems took up to ten sessions, and a third of people never learned.",
+   "visual": "compare",
+   "compare": {
+    "items": [
+     {
+      "label": "OLD",
+      "value": 10,
+      "text": "10 SESSIONS",
+      "color": "#ff6f6f"
+     },
+     {
+      "label": "NEW",
+      "value": 1,
+      "text": "< 1 HOUR",
+      "color": "#62f0ff"
+     }
+    ],
+    "stagger": 0.7
+   }
+  },
+  {
+   "id": "hour",
+   "text": "This one worked in under an hour.",
+   "visual": "mind",
+   "mode": "win",
+   "kicker": "UNDER AN\n*HOUR*",
+   "slam": true,
+   "kickerWord": 6
+  },
+  {
+   "id": "trick",
+   "text": "The trick? It listened for patterns the brain already makes, instead of forcing new ones.",
+   "visual": "mind",
+   "mode": "trick"
+  },
+  {
+   "id": "loop",
+   "text": "So the hard part wasn't teaching the brain. It was teaching the machine to listen.",
+   "visual": "mind",
+   "mode": "outro",
+   "kicker": "THE MACHINE\n*LISTENS*",
+   "kickerWord": 14
+  }
+ ]
+}

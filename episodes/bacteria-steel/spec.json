@@ -1,0 +1,93 @@
+{
+ "slug": "bacteria-steel",
+ "title": "Bacteria grew a super material",
+ "theme": "steel",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Rice University · Nature Communications",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Bacteria grew a material as strong as some metals.",
+   "visual": "bact",
+   "mode": "hero",
+   "kicker": "GROWN BY\n*BACTERIA*",
+   "captions": false
+  },
+  {
+   "id": "spin",
+   "text": "Some bacteria naturally spin tiny fibers of cellulose.",
+   "visual": "bact",
+   "mode": "spin"
+  },
+  {
+   "id": "tangle",
+   "text": "Normally, those fibers grow in a random tangle.",
+   "visual": "bact",
+   "mode": "tangle",
+   "kicker": "RANDOM\n*TANGLE*",
+   "kickerWord": 7
+  },
+  {
+   "id": "tank",
+   "text": "So scientists put the bacteria in a spinning tank.",
+   "visual": "bact",
+   "mode": "tank",
+   "fx": [
+    [
+     "hum",
+     0.2,
+     3,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "align",
+   "text": "The flow lined the fibers up as they grew, like combing hair.",
+   "visual": "bact",
+   "mode": "align",
+   "kicker": "*ALIGNED*",
+   "slam": true,
+   "fx": [
+    [
+     "swoosh",
+     0.8,
+     0.6,
+     0.5
+    ]
+   ],
+   "kickerWord": 2
+  },
+  {
+   "id": "553",
+   "text": "With boron nitride added, the sheets reached about 553 megapascals of strength.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 553,
+    "unit": "MPa TENSILE STRENGTH",
+    "color": "#7fe8ff"
+   }
+  },
+  {
+   "id": "props",
+   "text": "That's in the range of some aluminum alloys. And it's flexible, transparent, and biodegradable.",
+   "visual": "bact",
+   "mode": "sheet",
+   "sparkle": true
+  },
+  {
+   "id": "loop",
+   "text": "Tomorrow's materials might not be manufactured. They might be farmed.",
+   "visual": "bact",
+   "mode": "outro",
+   "kicker": "FARMED,\n*NOT MADE*",
+   "kickerWord": 9
+  }
+ ]
+}

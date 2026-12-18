@@ -455,3 +455,22 @@ export class Label {
     this.g.position.set(p.x + dx, p.y + dy, 0); this.t.material.opacity = a; this.g.scale.setScalar(0.85 + 0.15 * ease.outBack(a));
   }
 }
+
+// small rounded info chip (e.g. "NEW · DEC 2026", source line). dot = blinking red "live" dot
+export class Chip {
+  constructor(parent, text, { size = 34, fill = '#ffffff', bg = 'rgba(8,6,20,0.62)', border = 'rgba(255,255,255,0.22)', dot = false, mono = false } = {}) {
+    const c = document.createElement('canvas'), x = c.getContext('2d'); const font = `800 ${size}px "Montserrat"`;
+    x.font = font; x.letterSpacing = `${size * 0.08}px`; const tw = x.measureText(text).width; const padX = size * 0.7, dotW = dot ? size * 0.9 : 0;
+    c.width = Math.ceil(tw + padX * 2 + dotW); c.height = Math.ceil(size * 1.9);
+    x.font = font; x.letterSpacing = `${size * 0.08}px`; const r = c.height / 2;
+    x.fillStyle = bg; x.beginPath(); x.roundRect(1, 1, c.width - 2, c.height - 2, r); x.fill(); x.strokeStyle = border; x.lineWidth = 2; x.stroke();
+    x.fillStyle = fill; x.textBaseline = 'middle'; x.fillText(text, padX + dotW, c.height / 2 + size * 0.05);
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+    this.g = new THREE.Group(); parent.add(this.g); this.w = c.width; this.h = c.height;
+    this.mesh = new THREE.Mesh(new THREE.PlaneGeometry(c.width, c.height), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false }));
+    this.g.add(this.mesh);
+    if (dot) { this.dot = new THREE.Mesh(new THREE.CircleGeometry(size * 0.22, 24), new THREE.MeshBasicMaterial({ color: '#ff3b4f', transparent: true, depthTest: false, toneMapped: false }));
+      this.dot.position.x = -c.width / 2 + padX + size * 0.2; this.g.add(this.dot); }
+  }
+  update(a, t = 0) { this.g.visible = a > 0.01; this.mesh.material.opacity = a; if (this.dot) this.dot.material.opacity = a * (0.35 + 0.65 * (Math.sin(t * 5) > -0.2 ? 1 : 0)); }
+}

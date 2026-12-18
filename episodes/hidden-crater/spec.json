@@ -1,0 +1,99 @@
+{
+ "slug": "hidden-crater",
+ "title": "A crater found on satellite maps",
+ "theme": "sky",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · SEP 2026",
+ "source": "Western University · 2025 expedition",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "He found an asteroid crater on satellite maps.",
+   "visual": "crater",
+   "mode": "hero",
+   "kicker": "FOUND ON\n*SATELLITE MAPS*",
+   "captions": false
+  },
+  {
+   "id": "trip",
+   "text": "In 2024, an amateur astronomer was planning a camping trip in Quebec.",
+   "visual": "crater",
+   "mode": "map"
+  },
+  {
+   "id": "circle",
+   "text": "Scrolling through satellite images, he noticed a strange circle around a lake.",
+   "visual": "crater",
+   "mode": "circle",
+   "kicker": "A STRANGE\n*CIRCLE*",
+   "fx": [
+    [
+     "beep",
+     1.6,
+     0.2,
+     0.4
+    ]
+   ],
+   "kickerWord": 8
+  },
+  {
+   "id": "cones",
+   "text": "Last year, scientists went there and found shatter cones.",
+   "visual": "crater",
+   "mode": "cones",
+   "kicker": "SHATTER\n*CONES*",
+   "slam": true,
+   "kickerWord": 7
+  },
+  {
+   "id": "shock",
+   "text": "These rocks only form under the extreme shock of an asteroid impact.",
+   "visual": "crater",
+   "mode": "impact",
+   "fx": [
+    [
+     "explode",
+     0.5,
+     1.8,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "size",
+   "text": "The crater is about 25 kilometers wide and around 390 million years old.",
+   "visual": "card",
+   "card": {
+    "title": "UHACKATIK",
+    "lines": [
+     "QUEBEC, CANADA",
+     "*≈25 KM WIDE*",
+     "*≈390 MILLION YEARS*",
+     "FOUND BY AN AMATEUR"
+    ],
+    "color": "#7fe8ff"
+   }
+  },
+  {
+   "id": "name",
+   "text": "Its new name is Uhackatik.",
+   "visual": "crater",
+   "mode": "name",
+   "pron": {
+    "Uhackatik": "uhˈækətɪk"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you scroll a map, look closer. What else is hiding there?",
+   "visual": "crater",
+   "mode": "outro",
+   "kicker": "LOOK\n*CLOSER*",
+   "kickerWord": 8
+  }
+ ]
+}

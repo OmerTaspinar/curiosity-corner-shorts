@@ -1,0 +1,89 @@
+{
+ "slug": "muscle-robot",
+ "title": "A robot with real muscle",
+ "theme": "ocean",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · OCT 2026",
+ "source": "MIT · Advanced Functional Materials, Oct 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This robot swims with real muscle.",
+   "visual": "robo",
+   "mode": "hero",
+   "kicker": "A ROBOT WITH\n*REAL MUSCLE*",
+   "captions": false
+  },
+  {
+   "id": "grow",
+   "text": "At MIT, engineers grew muscle cells on a gel film thinner than a credit card.",
+   "visual": "robo",
+   "mode": "film"
+  },
+  {
+   "id": "light",
+   "text": "The cells were changed so they contract when light hits them.",
+   "visual": "robo",
+   "mode": "light",
+   "kicker": "LIGHT =\n*CONTRACT*",
+   "fx": [
+    [
+     "zap",
+     0.8,
+     0.9,
+     0.3
+    ]
+   ],
+   "kickerWord": 6
+  },
+  {
+   "id": "fins",
+   "text": "Two fins. Flash one with light, and the robot turns.",
+   "visual": "robo",
+   "mode": "turn",
+   "kicker": "*FLASH* & TURN",
+   "slam": true,
+   "kickerWord": 2
+  },
+  {
+   "id": "speed",
+   "text": "Top speed: about four body lengths per minute.",
+   "visual": "compare",
+   "compare": {
+    "items": [
+     {
+      "label": "ROBOT",
+      "value": 4,
+      "text": "4",
+      "color": "#ff6fa8"
+     },
+     {
+      "label": "OLYMPIAN",
+      "value": 65,
+      "text": "65",
+      "color": "#62f0ff"
+     }
+    ],
+    "stagger": 0.6
+   }
+  },
+  {
+   "id": "slow",
+   "text": "An Olympic swimmer manages up to sixty-five. So it's slow, for now.",
+   "visual": "robo",
+   "mode": "maze"
+  },
+  {
+   "id": "loop",
+   "text": "Part machine, part living tissue, steered by light. And it's just getting started.",
+   "visual": "robo",
+   "mode": "outro",
+   "kicker": "PART *ALIVE*",
+   "kickerWord": 3
+  }
+ ]
+}

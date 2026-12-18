@@ -3,3 +3,4 @@ models/
 episodes/*/build/
 episodes/*/*.mp4
 episodes/*/*.wav
+episodes/__pycache__/

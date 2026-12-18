@@ -1,0 +1,82 @@
+{
+ "slug": "new-shrew",
+ "title": "America found a new mammal",
+ "theme": "sky",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Journal of Mammalogy, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "America just found a new mammal.",
+   "visual": "shrew",
+   "mode": "hero",
+   "kicker": "A *NEW*\nMAMMAL",
+   "captions": false
+  },
+  {
+   "id": "first",
+   "text": "It's the first new land mammal discovered in the US in eighty years.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 80,
+    "unit": "YEARS SINCE THE LAST ONE",
+    "color": "#9be15d"
+   }
+  },
+  {
+   "id": "tiny",
+   "text": "And it weighs less than a nickel.",
+   "visual": "shrew",
+   "mode": "nickel",
+   "kicker": "LIGHTER THAN\nA *NICKEL*",
+   "kickerWord": 6
+  },
+  {
+   "id": "where",
+   "text": "It lives high in Colorado's San Juan Mountains.",
+   "visual": "shrew",
+   "mode": "mountains",
+   "fx": [
+    [
+     "wind",
+     0,
+     3,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "nine",
+   "text": "Only nine individuals are known.",
+   "visual": "shrew",
+   "mode": "nine",
+   "kicker": "ONLY *9*",
+   "slam": true,
+   "kickerWord": 1
+  },
+  {
+   "id": "name",
+   "text": "Its name: Sorex miipuvuchi.",
+   "visual": "shrew",
+   "mode": "name",
+   "pron": {
+    "Sorex": "sˈɔɹɛks",
+    "miipuvuchi": "mˌipuvˈutʃi"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "It was in America's backyard the whole time. So what else haven't we found?",
+   "visual": "shrew",
+   "mode": "outro",
+   "kicker": "WHAT ELSE\n*IS OUT THERE?*",
+   "kickerWord": 10
+  }
+ ]
+}

@@ -35,15 +35,18 @@ V = [
  ("glass-transparent", "Why Is Glass See-Through?", "Visible light doesn't have enough energy to be absorbed by glass's electrons, so it passes straight through.", ["glass", "light", "photons", "physics", "materials"]),
  ("salty-ocean", "Rain Is Fresh, So Why Is the Ocean Salty?", "Rain dissolves minerals from rocks, rivers carry them to the sea, and evaporation leaves the salt behind.", ["ocean", "salt water", "earth science", "geology", "water cycle"]),
 ]
+import importlib.util as _u, sys as _s
+_sp = _u.spec_from_file_location('s2', os.path.join(HERE, '..', 'episodes', '_specs2.py')); _m = _u.module_from_spec(_sp); _sp.loader.exec_module(_m)
+V += [(e['slug'], e['meta'][0], e['meta'][1] + ' Source: ' + e['source'] + '.', list(e['meta'][2])) for e in _m.EPISODES]
 start = datetime.date(2026, 11, 24)
 rows = []
 for i, (slug, title, desc, extra) in enumerate(V):
     tags = extra + BASE_TAGS
-    hashtags = "#shorts #science #didyouknow " + "#" + extra[0].replace(" ", "")
+    hashtags = "#shorts #science #didyouknow #" + "".join(ch for ch in extra[0] if ch.isalnum())
     full = f"{desc}\n\nFollow Curiosity Corner for a new mind-blowing fact every day.\n\n{hashtags}"
     rows.append({"day": i + 1, "date": (start + datetime.timedelta(days=i)).isoformat(), "time": "20:00 (TR) / 12:00 ET", "slug": slug,
                  "file": f"{i + 1:02d}-{slug}.mp4", "download": REL + f"{i + 1:02d}-{slug}.mp4", "cover": REL + f"{i + 1:02d}-{slug}-cover.jpg", "title": title, "description": full, "tags": ", ".join(tags),
-                 "pinned_comment": "Did you know this one already? Tell me in the comments 👇", "category": "Education", "audience": "Not made for kids"})
+                 "pinned_comment": ("Did you know this one already? Tell me in the comments 👇" if i < 30 else "What do you think is going on here? Drop your theory below 👇"), "category": "Education", "audience": "Not made for kids"})
 json.dump(rows, open(os.path.join(HERE, "upload_kit.json"), "w"), indent=1, ensure_ascii=False)
 with open(os.path.join(HERE, "upload_kit.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
@@ -56,13 +59,13 @@ def card(r):
 <a class="dl" href="{r["download"]}">Videoyu indir ↓</a><a class="dl" style="margin-left:14px" href="{r["cover"]}">Kapak ↓</a></header>{field("Başlık", r["title"])}{field("Açıklama", r["description"])}{field("Etiketler", r["tags"], True)}{field("Sabit yorum", r["pinned_comment"])}
 <div class="meta">Kategori: {r["category"]} · Kitle: {r["audience"]} · Dosya: {e(r["file"])}</div></section>'''
 
-page = f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Curiosity Corner — 30 günlük yükleme kiti</title>
+page = f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Curiosity Corner — 60 günlük yükleme kiti</title>
 <style>:root{{--bg:#0f0c1d;--card:#1a1530;--ink:#f3f0ff;--mut:#a59fc4;--acc:#ffd84d;--cy:#62f0ff}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}}
 .wrap{{max-width:880px;margin:0 auto;padding:28px 16px 60px}}h1{{font-size:26px;margin:0 0 4px}}p.sub{{color:var(--mut);margin:0 0 18px}}input{{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #33295a;background:#140f26;color:var(--ink);font-size:15px;margin-bottom:18px}}
 .card{{background:var(--card);border:1px solid #2c2450;border-radius:14px;padding:16px;margin-bottom:14px}}header{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}}.day{{background:var(--acc);color:#1a1300;font-weight:800;border-radius:6px;padding:2px 8px;font-size:13px}}
 .date{{color:var(--mut);font-size:13px}}.dl{{margin-left:auto;color:var(--cy);text-decoration:none;font-weight:600;font-size:14px}}.f{{margin:8px 0}}.fl{{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}}
 .fv{{white-space:pre-wrap;background:#120e22;border-radius:8px;padding:9px 11px;margin-top:4px}}.mono{{font-family:ui-monospace,Menlo,monospace;font-size:13px}}button{{background:#2c2450;color:var(--ink);border:0;border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer}}button.ok{{background:#2e7d4f}}.meta{{color:var(--mut);font-size:12px;margin-top:8px}}</style></head>
-<body><div class="wrap"><h1>Curiosity Corner — 30 günlük yükleme kiti</h1><p class="sub">Her gün bir Short. Başlık, açıklama ve etiketleri tek tıkla kopyala; videoyu karttaki bağlantıdan indir.</p>
+<body><div class="wrap"><h1>Curiosity Corner — 60 günlük yükleme kiti</h1><p class="sub">Her gün bir Short. Başlık, açıklama ve etiketleri tek tıkla kopyala; videoyu karttaki bağlantıdan indir.</p>
 <input placeholder="Ara: başlık veya konu…" oninput="f(this.value)">{"".join(card(r) for r in rows)}</div>
 <script>function cp(b){{const t=b.closest('.f').querySelector('.fv').innerText;navigator.clipboard.writeText(t).then(()=>{{b.textContent='Kopyalandı';b.classList.add('ok');setTimeout(()=>{{b.textContent='Kopyala';b.classList.remove('ok')}},1400)}}).catch(()=>{{const r=document.createRange();r.selectNodeContents(b.closest('.f').querySelector('.fv'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='Seçildi, Ctrl+C'}})}}
 function f(q){{q=q.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.q.includes(q)?'':'none')}}</script></body></html>'''

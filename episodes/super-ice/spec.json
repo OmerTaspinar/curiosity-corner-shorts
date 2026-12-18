@@ -1,0 +1,98 @@
+{
+ "slug": "super-ice",
+ "title": "Ice as strong as concrete",
+ "theme": "ice",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Hebrew University · Colloids and Surfaces B, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This ice is as strong as concrete.",
+   "visual": "ice",
+   "mode": "hero",
+   "kicker": "ICE AS STRONG\nAS *CONCRETE*",
+   "captions": false,
+   "fx": [
+    [
+     "hit",
+     0.9,
+     1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "ww2",
+   "text": "In World War Two, Britain tested ice mixed with wood pulp, called Pykrete.",
+   "visual": "ice",
+   "mode": "ww2",
+   "kicker": "*PYKRETE*",
+   "pron": {
+    "Pykrete": "pˈaɪkɹit"
+   },
+   "kickerWord": 12
+  },
+  {
+   "id": "now",
+   "text": "Now scientists in Jerusalem made a modern version.",
+   "visual": "ice",
+   "mode": "lab"
+  },
+  {
+   "id": "mix",
+   "text": "They froze water with cellulose nanocrystals and a special protein.",
+   "visual": "ice",
+   "mode": "mix",
+   "fx": [
+    [
+     "sparkle",
+     1.2,
+     1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "ten",
+   "text": "The result is about ten times stronger than normal ice.",
+   "visual": "ice",
+   "mode": "hammer",
+   "kicker": "*10×* STRONGER",
+   "slam": true,
+   "fx": [
+    [
+     "hit",
+     1.6,
+     1,
+     0.6
+    ]
+   ],
+   "kickerWord": 4
+  },
+  {
+   "id": "energy",
+   "text": "And it absorbs around seventy times more energy before it breaks.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 70,
+    "suffix": "×",
+    "unit": "MORE ENERGY ABSORBED",
+    "color": "#9fe8ff"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "Made from water and plants, it could one day be a building material that simply melts away.",
+   "visual": "ice",
+   "mode": "outro",
+   "kicker": "IT JUST\n*MELTS AWAY*",
+   "kickerWord": 15
+  }
+ ]
+}

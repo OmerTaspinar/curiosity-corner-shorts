@@ -1,0 +1,74 @@
+{
+ "slug": "failed-supernova",
+ "title": "Stars that vanish without exploding",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "Caltech · Physical Review D, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Some giant stars don't explode. They vanish.",
+   "visual": "fsn",
+   "mode": "hero",
+   "kicker": "STARS THAT\n*VANISH*",
+   "captions": false
+  },
+  {
+   "id": "sample",
+   "text": "In 257 black hole collisions, scientists found a strange pattern.",
+   "visual": "fsn",
+   "mode": "merge",
+   "kicker": "*257* COLLISIONS",
+   "fx": [
+    [
+     "tone",
+     0.8,
+     2,
+     0.3
+    ]
+   ],
+   "kickerWord": 1
+  },
+  {
+   "id": "ten",
+   "text": "About three in four involve black holes near ten times the Sun's mass.",
+   "visual": "fsn",
+   "mode": "hist"
+  },
+  {
+   "id": "gap",
+   "text": "And between twelve and sixteen? Almost nothing. A gap.",
+   "visual": "fsn",
+   "mode": "gap",
+   "kicker": "*THE GAP*",
+   "slam": true,
+   "kickerWord": 8
+  },
+  {
+   "id": "why",
+   "text": "The best explanation: those black holes came from stars that collapsed without a supernova.",
+   "visual": "fsn",
+   "mode": "collapse",
+   "rise": true
+  },
+  {
+   "id": "dark",
+   "text": "No explosion. No flash. The star just goes dark.",
+   "visual": "fsn",
+   "mode": "dark",
+   "kicker": "IT JUST\n*GOES DARK*",
+   "kickerWord": 8
+  },
+  {
+   "id": "loop",
+   "text": "Astronomers haven't confirmed one yet. So somewhere tonight, a star might simply blink out.",
+   "visual": "fsn",
+   "mode": "outro"
+  }
+ ]
+}

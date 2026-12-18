@@ -1,0 +1,100 @@
+{
+ "slug": "dino-steak-knives",
+ "title": "Dinosaurs sawed their food",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "University of Reading · Palaeontology, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Meat-eating dinosaurs didn't just bite. They sawed.",
+   "visual": "dino",
+   "mode": "hero",
+   "kicker": "DINOSAURS\n*SAWED*",
+   "captions": false,
+   "fx": [
+    [
+     "creak",
+     1.0,
+     1.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "teeth",
+   "text": "Allosaurus and Velociraptor had flat, curved teeth, serrated on both edges.",
+   "visual": "dino",
+   "mode": "teeth"
+  },
+  {
+   "id": "machine",
+   "text": "To test them, scientists built a machine: the DinoSAW.",
+   "visual": "dino",
+   "mode": "machine",
+   "kicker": "THE *DINOSAW*",
+   "slam": true,
+   "pron": {
+    "DinoSAW": "dˈaɪnoʊsˌɔ"
+   },
+   "fx": [
+    [
+     "hum",
+     0.4,
+     2.5,
+     0.4
+    ]
+   ],
+   "kickerWord": 8
+  },
+  {
+   "id": "gel",
+   "text": "It cut into gel that behaves like flesh, with a replica tooth.",
+   "visual": "dino",
+   "mode": "gel"
+  },
+  {
+   "id": "force",
+   "text": "A straight bite needed about twenty-one newtons. A backward pull, only fourteen.",
+   "visual": "compare",
+   "compare": {
+    "items": [
+     {
+      "label": "BITE",
+      "value": 21.4,
+      "text": "21 N",
+      "color": "#ff6f6f",
+      "dec": 0
+     },
+     {
+      "label": "PULL",
+      "value": 14,
+      "text": "14 N",
+      "color": "#ffd84d",
+      "dec": 0
+     }
+    ],
+    "stagger": 1.6
+   }
+  },
+  {
+   "id": "why",
+   "text": "Pulling back lets both serrated edges cut, so it takes about a third less force.",
+   "visual": "dino",
+   "mode": "pull",
+   "kicker": "*⅓* LESS FORCE",
+   "kickerWord": 12
+  },
+  {
+   "id": "loop",
+   "text": "So they likely used their S-shaped necks to rip backward, just like eagles and Komodo dragons today.",
+   "visual": "dino",
+   "mode": "outro"
+  }
+ ]
+}

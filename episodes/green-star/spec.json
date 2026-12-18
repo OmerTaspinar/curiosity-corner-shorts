@@ -1,0 +1,86 @@
+{
+ "slug": "green-star",
+ "title": "Green stars shouldn't exist",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · OCT 2026",
+ "source": "University of Warwick · RAS Techniques & Instruments, Oct 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Green stars shouldn't exist.",
+   "visual": "gstar",
+   "mode": "hero",
+   "kicker": "A *GREEN*\nSTAR",
+   "captions": false
+  },
+  {
+   "id": "colors",
+   "text": "Stars glow red, orange, yellow, white, or blue. Never green.",
+   "visual": "gstar",
+   "mode": "colors"
+  },
+  {
+   "id": "why",
+   "text": "A star shines in every color at once, and green mixed with everything else just looks white.",
+   "visual": "gstar",
+   "mode": "mix"
+  },
+  {
+   "id": "found",
+   "text": "But astronomers found a white dwarf that really looks green.",
+   "visual": "gstar",
+   "mode": "found",
+   "rise": true
+  },
+  {
+   "id": "eat",
+   "text": "The reason is grim. It's swallowing rocky debris, the shattered remains of planets.",
+   "visual": "gstar",
+   "mode": "eat",
+   "kicker": "EATING\n*PLANETS*",
+   "slam": true,
+   "fx": [
+    [
+     "rumble",
+     1.0,
+     2.5,
+     0.5
+    ]
+   ],
+   "kickerWord": 5
+  },
+  {
+   "id": "sodium",
+   "text": "Sodium from that debris soaks up orange light.",
+   "visual": "gstar",
+   "mode": "sodium",
+   "fx": [
+    [
+     "tone",
+     0.5,
+     1.5,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Take orange out of white, and what's left glows green.",
+   "visual": "gstar",
+   "mode": "green",
+   "kicker": "WHAT'S LEFT:\n*GREEN*",
+   "kickerWord": 9
+  },
+  {
+   "id": "loop",
+   "text": "So that green glow is the ghost of worlds that used to exist.",
+   "visual": "gstar",
+   "mode": "outro"
+  }
+ ]
+}

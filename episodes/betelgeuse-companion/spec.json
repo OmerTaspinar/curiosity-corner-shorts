@@ -1,0 +1,88 @@
+{
+ "slug": "betelgeuse-companion",
+ "title": "Something is moving inside Betelgeuse",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "MIT Haystack · The Astronomical Journal, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Something is plowing through Betelgeuse.",
+   "visual": "betel",
+   "mode": "hero",
+   "kicker": "SOMETHING IN\n*BETELGEUSE*",
+   "captions": false,
+   "pron": {
+    "Betelgeuse": "bˈitəlʤus"
+   }
+  },
+  {
+   "id": "huge",
+   "text": "Betelgeuse is so huge that, in place of our Sun, it would swallow the orbit of Mars.",
+   "visual": "betel",
+   "mode": "huge",
+   "pron": {
+    "Betelgeuse": "bˈitəlʤus"
+   }
+  },
+  {
+   "id": "shape",
+   "text": "Radio telescopes noticed its shape kept changing, from round to stretched.",
+   "visual": "betel",
+   "mode": "shape",
+   "fx": [
+    [
+     "tone",
+     0.6,
+     2,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "cause",
+   "text": "The cause: a hidden companion star, named Siwarha.",
+   "visual": "betel",
+   "mode": "reveal",
+   "kicker": "*SIWARHA*",
+   "slam": true,
+   "pron": {
+    "Siwarha": "sɪwˈɑɹhə"
+   },
+   "kickerWord": 7
+  },
+  {
+   "id": "inside",
+   "text": "It orbits so close that it travels through the giant's own atmosphere.",
+   "visual": "betel",
+   "mode": "orbit"
+  },
+  {
+   "id": "wake",
+   "text": "Like a boat in water, it leaves a wake behind it.",
+   "visual": "betel",
+   "mode": "wake",
+   "kicker": "IT LEAVES\nA *WAKE*",
+   "fx": [
+    [
+     "wind",
+     0.3,
+     2.5,
+     0.4
+    ]
+   ],
+   "kickerWord": 8
+  },
+  {
+   "id": "loop",
+   "text": "It's far too faint to see directly. We only know it's there from the trail it leaves.",
+   "visual": "betel",
+   "mode": "outro"
+  }
+ ]
+}

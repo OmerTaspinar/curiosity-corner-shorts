@@ -1,0 +1,77 @@
+{
+ "slug": "moon-5-hours",
+ "title": "The Moon formed in 5 hours",
+ "theme": "space",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · SEP 2026",
+ "source": "Astrophysical Journal Letters, Sep 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "The Moon may have formed in five hours.",
+   "visual": "moonf",
+   "mode": "hero",
+   "kicker": "THE MOON\nIN *5 HOURS*",
+   "captions": false
+  },
+  {
+   "id": "theia",
+   "text": "Four and a half billion years ago, a Mars-sized world called Theia slammed into Earth.",
+   "visual": "moonf",
+   "mode": "impact",
+   "fx": [
+    [
+     "explode",
+     3.2,
+     1.8,
+     0.9
+    ]
+   ],
+   "pron": {
+    "Theia": "θˈiə"
+   }
+  },
+  {
+   "id": "old",
+   "text": "For decades, models said the debris slowly gathered into the Moon over months or years.",
+   "visual": "moonf",
+   "mode": "disk"
+  },
+  {
+   "id": "liquid",
+   "text": "But those models treated rock like a liquid.",
+   "visual": "moonf",
+   "mode": "liquid",
+   "kicker": "ROCK AS\n*LIQUID?*",
+   "kickerWord": 7
+  },
+  {
+   "id": "new",
+   "text": "A new simulation added what was missing: the strength of solid rock.",
+   "visual": "moonf",
+   "mode": "solid",
+   "rise": true
+  },
+  {
+   "id": "five",
+   "text": "In some runs, an intact Moon was flung into orbit within about five hours.",
+   "visual": "moonf",
+   "mode": "fling",
+   "kicker": "*5 HOURS*",
+   "slam": true,
+   "kickerWord": 12
+  },
+  {
+   "id": "loop",
+   "text": "That's shorter than a flight across the Atlantic. The Moon you see tonight began in a single afternoon.",
+   "visual": "moonf",
+   "mode": "outro",
+   "kicker": "ONE\n*AFTERNOON*",
+   "kickerWord": 17
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "lava-sunscreen",
+ "title": "A planet with sunscreen",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · OCT 2026",
+ "source": "University of Birmingham · The Astronomical Journal, Oct 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This planet wears sunscreen.",
+   "visual": "lava",
+   "mode": "hero",
+   "kicker": "A PLANET WITH\n*SUNSCREEN*",
+   "captions": false
+  },
+  {
+   "id": "world",
+   "text": "TOI-561 b is a rocky lava world. A year there lasts less than eleven hours.",
+   "visual": "lava",
+   "mode": "orbit",
+   "pron": {
+    "TOI-561": "tˈi ˈoʊ ˈaɪ fˈaɪv sˈɪksti wˈʌn"
+   }
+  },
+  {
+   "id": "lost",
+   "text": "It's so close to its star that it should have lost its atmosphere billions of years ago.",
+   "visual": "lava",
+   "mode": "strip",
+   "fx": [
+    [
+     "wind",
+     0.4,
+     3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "cool",
+   "text": "But when astronomers measured it, its dayside was far cooler than predicted.",
+   "visual": "lava",
+   "mode": "thermal",
+   "kicker": "TOO\n*COOL*",
+   "kickerWord": 9
+  },
+  {
+   "id": "clouds",
+   "text": "The explanation: a thick atmosphere, with clouds made of rock.",
+   "visual": "lava",
+   "mode": "clouds",
+   "kicker": "CLOUDS\nMADE OF *ROCK*",
+   "slam": true,
+   "kickerWord": 9
+  },
+  {
+   "id": "reflect",
+   "text": "Those clouds reflect about seventy-five percent of the starlight before it reaches the surface.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 75,
+    "suffix": "%",
+    "unit": "OF STARLIGHT REFLECTED",
+    "color": "#ffd27a"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "A shield of floating stone, on a planet made of lava.",
+   "visual": "lava",
+   "mode": "outro"
+  }
+ ]
+}

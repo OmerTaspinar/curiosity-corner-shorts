@@ -1,0 +1,82 @@
+{
+ "slug": "cave-dna",
+ "title": "DNA on cave walls",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Max Planck Institute · Nature Communications, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Cave walls remembered who was there.",
+   "visual": "cave",
+   "mode": "hero",
+   "kicker": "DNA ON\n*CAVE WALLS*",
+   "captions": false
+  },
+  {
+   "id": "art",
+   "text": "Prehistoric people left art in caves across Spain and Portugal.",
+   "visual": "cave",
+   "mode": "art"
+  },
+  {
+   "id": "samples",
+   "text": "Scientists scraped fifty-four tiny samples from those walls.",
+   "visual": "cave",
+   "mode": "scrape",
+   "kicker": "*54* SAMPLES",
+   "fx": [
+    [
+     "click",
+     1.0
+    ],
+    [
+     "click",
+     1.3
+    ]
+   ],
+   "kickerWord": 2
+  },
+  {
+   "id": "five",
+   "text": "Five still held real ancient human DNA.",
+   "visual": "cave",
+   "mode": "dna",
+   "kicker": "ANCIENT\n*HUMAN DNA*",
+   "slam": true,
+   "kickerWord": 5
+  },
+  {
+   "id": "saliva",
+   "text": "In two, there was no animal DNA at all. Only human, maybe from saliva.",
+   "visual": "cave",
+   "mode": "saliva"
+  },
+  {
+   "id": "women",
+   "text": "And three of the five came mostly from women.",
+   "visual": "cave",
+   "mode": "women",
+   "kicker": "MOSTLY\n*WOMEN*",
+   "kickerWord": 8
+  },
+  {
+   "id": "crust",
+   "text": "Mineral crusts may have helped protect it, like a time capsule.",
+   "visual": "cave",
+   "mode": "crust",
+   "sparkle": true
+  },
+  {
+   "id": "loop",
+   "text": "So every wall you touch might be keeping a record of you.",
+   "visual": "cave",
+   "mode": "outro"
+  }
+ ]
+}

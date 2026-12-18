@@ -1,0 +1,105 @@
+{
+ "slug": "giant-scorpion",
+ "title": "A one-meter scorpion",
+ "theme": "fire",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · DEC 2026",
+ "source": "Natural History Museum London · Palaeontology, Dec 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "A scorpion as long as your leg.",
+   "visual": "scorp",
+   "mode": "hero",
+   "kicker": "A *1-METER*\nSCORPION",
+   "captions": false,
+   "fx": [
+    [
+     "creak",
+     0.5,
+     1.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "1871",
+   "text": "In 1871, fossil pieces found in England were labeled as a giant woodlouse-like creature.",
+   "visual": "scorp",
+   "mode": "fossil"
+  },
+  {
+   "id": "150",
+   "text": "For over 150 years, that's what everyone thought it was.",
+   "visual": "timeline",
+   "timeline": {
+    "marks": [
+     {
+      "label": "1871",
+      "sub": "WRONG LABEL"
+     },
+     {
+      "label": "150 YRS",
+      "sub": "UNSOLVED"
+     },
+     {
+      "label": "2026",
+      "sub": "SOLVED",
+      "accent": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "truth",
+   "text": "Now, compared with better fossils, the truth is out: it was a scorpion.",
+   "visual": "scorp",
+   "mode": "reveal",
+   "kicker": "A *SCORPION*",
+   "slam": true,
+   "kickerWord": 12
+  },
+  {
+   "id": "size",
+   "text": "Praearcturus gigas. About one meter long, with claws over sixteen centimeters.",
+   "visual": "scorp",
+   "mode": "size",
+   "pron": {
+    "Praearcturus": "pɹˌiɑɹktˈʊɹəs",
+    "gigas": "ʤˈaɪɡəs"
+   }
+  },
+  {
+   "id": "trees",
+   "text": "It lived 415 million years ago, before there were trees.",
+   "visual": "scorp",
+   "mode": "world",
+   "kicker": "BEFORE\n*TREES*",
+   "kickerWord": 9
+  },
+  {
+   "id": "water",
+   "text": "It may even have hunted partly in water.",
+   "visual": "scorp",
+   "mode": "water",
+   "fx": [
+    [
+     "splash",
+     0.6,
+     1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "The biggest scorpion ever, hiding in plain sight for 150 years.",
+   "visual": "scorp",
+   "mode": "outro"
+  }
+ ]
+}

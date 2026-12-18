@@ -1,0 +1,79 @@
+{
+ "slug": "jonathan-tortoise",
+ "title": "Born in 1832",
+ "theme": "sky",
+ "voice": {
+  "name": "am_michael",
+  "speed": 1.08
+ },
+ "music": "mystery",
+ "tag": "NEW · NOV 2026",
+ "source": "University of Cambridge · Science Advances, Nov 2026",
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "This tortoise was born in 1832.",
+   "visual": "tort",
+   "mode": "hero",
+   "kicker": "BORN IN\n*1832*",
+   "captions": false
+  },
+  {
+   "id": "meet",
+   "text": "Meet Jonathan. About 194 years old, the oldest known land animal alive.",
+   "visual": "tort",
+   "mode": "meet",
+   "kicker": "*194* YEARS OLD",
+   "kickerWord": 3
+  },
+  {
+   "id": "island",
+   "text": "He arrived on the island of Saint Helena 144 years ago, and he's still there.",
+   "visual": "tort",
+   "mode": "island",
+   "fx": [
+    [
+     "wind",
+     0.2,
+     3,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "dna",
+   "text": "Now scientists have read his DNA.",
+   "visual": "tort",
+   "mode": "dna",
+   "kicker": "HIS *DNA*",
+   "slam": true,
+   "kickerWord": 5
+  },
+  {
+   "id": "287",
+   "text": "They found 287 unusual gene variants linked to protection against aging.",
+   "visual": "bigStat",
+   "stat": {
+    "from": 0,
+    "to": 287,
+    "unit": "ANTI-AGING GENE VARIANTS",
+    "color": "#9be15d"
+   }
+  },
+  {
+   "id": "young",
+   "text": "And his genes still behave like a much younger tortoise's.",
+   "visual": "tort",
+   "mode": "young",
+   "sparkle": true
+  },
+  {
+   "id": "loop",
+   "text": "He was alive before the telephone was invented, and he might outlive us all.",
+   "visual": "tort",
+   "mode": "outro",
+   "kicker": "OLDER THAN\nTHE *TELEPHONE*",
+   "kickerWord": 5
+  }
+ ]
+}
