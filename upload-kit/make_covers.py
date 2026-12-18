@@ -8,6 +8,7 @@ def font(size, w='Black'):
 PICK = json.load(open(sys.argv[1]))  # {slug: path_to_frame}
 kit = json.load(open(os.path.join(ROOT, 'upload-kit/upload_kit.json')))
 for row in kit:
+    if row['slug'] not in PICK: continue
     slug = row['slug']; spec = json.load(open(os.path.join(ROOT, f'episodes/{slug}/spec.json')))
     text = spec['scenes'][0].get('kicker') or row['title'].upper()
     im = Image.open(PICK[slug]).convert('RGB').resize((1080, 1920))
